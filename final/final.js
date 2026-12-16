@@ -2,7 +2,7 @@ const herbs = [
     {
         tags: ['aloe vera'],
         name: 'Aloe Vera',
-        image: './images/aloevera.png',
+        image: 'images/aloevera.png',
         uses: 'Skin irritation, burns, eczema, sunburn, digestive, discomfort, hair/scalp hydration, immune support, anti-aging, wounds, rashes, dry lips, fever',
         preparations: 'Gel, cream, lotion, mask, balm, oil, serum, compress, drink',
         properties: 'Soothing, hydrating, reduces inflammation, promotes healing, cooling, antibacterial',
@@ -11,7 +11,7 @@ const herbs = [
     {
         tags: ['ashwagandha'],
         name: 'Ashwagandha',
-        image: './images/ashwagandha.png',
+        image: 'images/ashwagandha.png',
         uses: 'Fatigue, stress, hormonal imbalance, sleep difficulties, reproductive support, anxiety, vitality, adrenal support, anti-aging',
         preparations: 'Powder, capsule, tonic, tea, serum',
         properties: 'Adaptogen, stress relief, balances cortisol and hormones, promotes restful sleep, improves stamina',
@@ -20,7 +20,7 @@ const herbs = [
     {
         tags: ['basil'],
         name: 'Basil',
-        image: './images/basil.png',
+        image: 'images/basil.png',
         uses: 'Immune support, stress, digestion, sleep aid, energy, focus, reproductive health, lung health, PMS',
         preparations: 'Tea, infusion, powder blend, capsule, tonic',
         properties: 'Adaptogen, anti-stress, immune booster, balances blood sugar, anti-inflammatory, promotes restful sleep',
@@ -29,7 +29,7 @@ const herbs = [
     {
         tags: ['elderberry'],
         name: 'Elderberry',
-        image: './images/elderberry.png',
+        image: 'images/elderberry.png',
         uses: 'Immune boost, colds, flu, fever, coughs, sore throat',
         preparations: 'Syrup, tea, infusion, tonic, elixir',
         properties: 'Antiviral, immune-boosting, reduces duration and severity of illness',
@@ -38,7 +38,7 @@ const herbs = [
     {
         tags: ['peppermint'],
         name: 'Peppermint',
-        image: './images/peppermint.png',
+        image: 'images/peppermint.png',
         uses: 'Headaches, digestive upset, cough, nausea, stress, congestion, fever, bloating, energy, PMS, sinus, oral care',
         preparations: 'Tea, syrup, rinse, oil, remedy, steam, compress, lip balm',
         properties: 'Cooling, relaxing smooth muscle, clears sinuses, relieves tension, antibacterial (mild), relieves headaches',
