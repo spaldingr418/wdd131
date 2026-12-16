@@ -1,0 +1,162 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+html, body {
+    background-color: #f8fcf5;
+    background-image: url("images/background.png");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+body {
+    display:flex;
+    flex-direction: column;
+    font-family: Cormorant Garamond;
+}
+
+main {
+    flex: 1;
+}
+
+.logo {
+    max-width: 100px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255,255,255,0.85);
+    backdrop-filter: blur(3px);
+    border-bottom: 2px solid #37401E;
+}
+
+footer {
+    background-color: rgba(255,255,255,0.85);
+    padding: 1rem;
+    border-top: 2px solid #37401E;
+    color: #47321D;
+    text-decoration: none;
+    text-align: center;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+h1 {
+    margin: 0;
+    color: #47321D;
+    font-size: 2rem;
+}
+
+h1, h2, h3 {
+    font-family: Berkshire Swash;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #47321D;
+    font-weight: bold;
+}
+
+.search-form {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.search-input {
+    width: 400px;
+    padding: .5rem;
+    border: 1px solid #8ca67d;
+    border-radius: 20px 0 0 20px;
+    margin: 0 auto;
+}
+
+.search-btn {
+    padding: .5rem .75rem;
+    border: 1px solid #8ca67d;
+    border-left: none;
+    border-radius: 0 20px 20px 0;
+    background: #8ca67d;
+    cursor: pointer;
+}
+
+.search {
+    width: 18px;
+}
+
+img {
+    max-width: 200px;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 1rem auto;
+    padding: 2rem;
+}
+
+p {
+    flex: 1;
+    font-size: 1.5rem;
+}
+
+.card {
+    border: 1px solid #47321D;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.card img {
+    width: 200px;
+    height: 250px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 1rem auto;
+}
+
+.tags {
+    display: block;
+    background-color: rgb(204, 202, 202);
+    border: 1px solid #776B41;
+    padding: .25rem .5rem;
+    margin: 0 auto 1rem auto;
+    width: fit-content;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
